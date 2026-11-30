@@ -1,20 +1,11 @@
 {
-  "fetchedAt": "2026-11-30T04:01:24.996Z",
+  "fetchedAt": "2026-11-30T16:00:56.491Z",
   "launches": [
-    {
-      "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-      "name": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
-      "net": "2026-11-29T15:47:23Z",
-      "statusId": 3,
-      "precise": true,
-      "vehicle": "Falcon 9 Block 5",
-      "location": "Space Launch Complex 40, Cape Canaveral SFS, FL, USA"
-    },
     {
       "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
       "name": "USSF-380",
       "net": "2026-11-30T04:22:05Z",
-      "statusId": 1,
+      "statusId": 3,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
@@ -1226,6 +1217,15 @@
       "location": "Launch Complex 39A, Kennedy Space Center, FL, USA"
     },
     {
+      "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
+      "name": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
+      "net": "2026-11-29T15:47:23Z",
+      "statusId": 3,
+      "precise": true,
+      "vehicle": "Falcon 9 Block 5",
+      "location": "Space Launch Complex 40, Cape Canaveral SFS, FL, USA"
+    },
+    {
       "id": "460d9db7-eaf6-4cd9-b095-cff433534c09",
       "name": "USSF-266",
       "net": "2026-11-24T16:08:59Z",
@@ -1386,15 +1386,6 @@
       "precise": true,
       "vehicle": "Starship V3",
       "location": "Orbital Launch Pad 2, SpaceX Starbase, TX, USA"
-    },
-    {
-      "id": "7330d83b-c478-426c-8859-f9e3a335876d",
-      "name": "USSF-385",
-      "net": "2026-09-26T14:00:54Z",
-      "statusId": 3,
-      "precise": true,
-      "vehicle": "Falcon 9 Block 5",
-      "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
     }
   ]
 }
