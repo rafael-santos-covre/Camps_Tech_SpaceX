@@ -1,15 +1,6 @@
 {
-  "fetchedAt": "2026-12-01T06:42:42.891Z",
+  "fetchedAt": "2026-12-02T04:08:14.549Z",
   "launches": [
-    {
-      "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-      "name": "NROL-132",
-      "net": "2026-12-03T20:16:00Z",
-      "statusId": 1,
-      "precise": true,
-      "vehicle": "Falcon 9 Block 5",
-      "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
-    },
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
       "name": "CHORUS",
@@ -18,6 +9,15 @@
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 40, Cape Canaveral SFS, FL, USA"
+    },
+    {
+      "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+      "name": "NROL-132",
+      "net": "2026-12-04T20:02:00Z",
+      "statusId": 1,
+      "precise": true,
+      "vehicle": "Falcon 9 Block 5",
+      "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
     },
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
