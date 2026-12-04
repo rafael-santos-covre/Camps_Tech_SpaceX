@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T04:10:06.850Z",
+  "fetchedAt": "2026-12-04T05:28:58.773Z",
   "launches": [
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
@@ -22,8 +22,8 @@
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
       "name": "OneWeb 21",
-      "net": "2026-12-06T15:44:00Z",
-      "statusId": 8,
+      "net": "2026-12-06T15:54:00Z",
+      "statusId": 1,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
@@ -31,8 +31,8 @@
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "name": "NROL-53",
-      "net": "2026-12-10T13:50:00Z",
-      "statusId": 8,
+      "net": "2026-12-10T14:01:00Z",
+      "statusId": 1,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
@@ -81,6 +81,15 @@
       "precise": false,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
+    },
+    {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "name": "Starlink Group 31-3 (Starship Flight 16)",
+      "net": "2026-12-31T00:00:00Z",
+      "statusId": 2,
+      "precise": false,
+      "vehicle": "Starship V3",
+      "location": "Orbital Launch Pad 2, SpaceX Starbase, TX, USA"
     },
     {
       "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
