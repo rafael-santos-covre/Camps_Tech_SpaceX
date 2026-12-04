@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-04T14:03:54.906Z",
+  "fetchedAt": "2026-12-04T22:07:24.364Z",
   "launches": [
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
       "name": "CHORUS",
       "net": "2026-12-04T12:55:00Z",
-      "statusId": 6,
+      "statusId": 3,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 40, Cape Canaveral SFS, FL, USA"
@@ -13,7 +13,7 @@
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
       "name": "NROL-132",
-      "net": "2026-12-04T20:17:56Z",
+      "net": "2026-12-05T19:48:00Z",
       "statusId": 1,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
@@ -22,7 +22,7 @@
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
       "name": "OneWeb 21",
-      "net": "2026-12-06T15:54:00Z",
+      "net": "2026-12-07T15:50:00Z",
       "statusId": 1,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
