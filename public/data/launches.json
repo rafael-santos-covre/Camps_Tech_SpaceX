@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-04T05:28:58.773Z",
+  "fetchedAt": "2026-12-04T14:03:54.906Z",
   "launches": [
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
       "name": "CHORUS",
       "net": "2026-12-04T12:55:00Z",
-      "statusId": 1,
+      "statusId": 6,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 40, Cape Canaveral SFS, FL, USA"
@@ -13,7 +13,7 @@
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
       "name": "NROL-132",
-      "net": "2026-12-04T20:02:00Z",
+      "net": "2026-12-04T20:17:56Z",
       "statusId": 1,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
@@ -1404,15 +1404,6 @@
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 40, Cape Canaveral SFS, FL, USA"
-    },
-    {
-      "id": "7d1afb26-6f9c-429b-9ccf-29012fd1e519",
-      "name": "Starlink Group 31-1 (Starship Flight 14)",
-      "net": "2026-09-28T12:48:59Z",
-      "statusId": 3,
-      "precise": true,
-      "vehicle": "Starship V3",
-      "location": "Orbital Launch Pad 2, SpaceX Starbase, TX, USA"
     }
   ]
 }
