@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-05T13:05:09.998Z",
+  "fetchedAt": "2026-12-05T21:25:23.686Z",
   "launches": [
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
       "name": "NROL-132",
-      "net": "2026-12-05T19:48:00Z",
-      "statusId": 1,
+      "net": "2026-12-05T21:00:00Z",
+      "statusId": 6,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
@@ -1395,15 +1395,6 @@
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
-    },
-    {
-      "id": "18441371-8b2e-457c-afb5-1ec1b11ab630",
-      "name": "Crew-13",
-      "net": "2026-10-01T15:10:06Z",
-      "statusId": 3,
-      "precise": true,
-      "vehicle": "Falcon 9 Block 5",
-      "location": "Space Launch Complex 40, Cape Canaveral SFS, FL, USA"
     }
   ]
 }
