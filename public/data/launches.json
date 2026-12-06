@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-05T21:25:23.686Z",
+  "fetchedAt": "2026-12-06T02:37:01.098Z",
   "launches": [
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
       "name": "NROL-132",
       "net": "2026-12-05T21:00:00Z",
-      "statusId": 6,
+      "statusId": 3,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
