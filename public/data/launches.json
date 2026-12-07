@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T01:59:39.645Z",
+  "fetchedAt": "2026-12-07T11:22:45.846Z",
   "launches": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -128,15 +128,6 @@
       "location": "Unknown Pad, Cape Canaveral SFS, FL, USA"
     },
     {
-      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-      "name": "Griffin Mission One",
-      "net": "2027-01-06T00:00:00Z",
-      "statusId": 2,
-      "precise": false,
-      "vehicle": "Falcon Heavy",
-      "location": "Launch Complex 39A, Kennedy Space Center, FL, USA"
-    },
-    {
       "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
       "name": "Amazon Leo (LF-05)",
       "net": "2027-01-31T00:00:00Z",
@@ -171,6 +162,15 @@
       "precise": false,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
+    },
+    {
+      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+      "name": "Griffin Mission One",
+      "net": "2027-01-31T00:00:00Z",
+      "statusId": 2,
+      "precise": false,
+      "vehicle": "Falcon Heavy",
+      "location": "Launch Complex 39A, Kennedy Space Center, FL, USA"
     },
     {
       "id": "3624047e-9891-420b-820f-7db4a7570383",
