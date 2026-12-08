@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-07T11:22:45.846Z",
+  "fetchedAt": "2026-12-08T00:42:32.918Z",
   "launches": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
       "name": "OneWeb 21",
       "net": "2026-12-07T15:50:00Z",
-      "statusId": 1,
+      "statusId": 3,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
@@ -21,9 +21,27 @@
     },
     {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
-      "name": "USSF-xxx (\"TH-4\")",
+      "name": "USSF-321",
       "net": "2026-12-13T00:20:00Z",
+      "statusId": 1,
+      "precise": true,
+      "vehicle": "Falcon 9 Block 5",
+      "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
+    },
+    {
+      "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
+      "name": "USSF-xxx (\"R-8\")",
+      "net": "2026-12-16T02:35:00Z",
       "statusId": 8,
+      "precise": true,
+      "vehicle": "Falcon 9 Block 5",
+      "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
+    },
+    {
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "name": "Starlink Group 15-21",
+      "net": "2026-12-18T21:14:00Z",
+      "statusId": 1,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
@@ -49,15 +67,6 @@
     {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
       "name": "NROL-195",
-      "net": "2026-12-31T00:00:00Z",
-      "statusId": 2,
-      "precise": false,
-      "vehicle": "Falcon 9 Block 5",
-      "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
-    },
-    {
-      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "name": "Starlink Group 15-21",
       "net": "2026-12-31T00:00:00Z",
       "statusId": 2,
       "precise": false,
@@ -1395,15 +1404,6 @@
       "precise": true,
       "vehicle": "Falcon Heavy",
       "location": "Launch Complex 39A, Kennedy Space Center, FL, USA"
-    },
-    {
-      "id": "67213393-7983-4c06-8b44-b8c785a5ed79",
-      "name": "Transporter 18 (Dedicated SSO Rideshare)",
-      "net": "2026-10-01T18:32:00Z",
-      "statusId": 3,
-      "precise": true,
-      "vehicle": "Falcon 9 Block 5",
-      "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
     }
   ]
 }
