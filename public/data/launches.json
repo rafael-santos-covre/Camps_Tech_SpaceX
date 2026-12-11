@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-11T04:41:00.092Z",
+  "fetchedAt": "2026-12-11T21:47:07.838Z",
   "launches": [
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "name": "NROL-53",
       "net": "2026-12-11T14:00:00Z",
-      "statusId": 1,
+      "statusId": 3,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
@@ -63,15 +63,6 @@
       "precise": false,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 40, Cape Canaveral SFS, FL, USA"
-    },
-    {
-      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
-      "name": "NROL-195",
-      "net": "2026-12-31T00:00:00Z",
-      "statusId": 2,
-      "precise": false,
-      "vehicle": "Falcon 9 Block 5",
-      "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
     },
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
@@ -182,6 +173,15 @@
       "location": "Launch Complex 39A, Kennedy Space Center, FL, USA"
     },
     {
+      "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
+      "name": "Starlink Group 30-1 (Starship Flight 17)",
+      "net": "2027-01-31T00:00:00Z",
+      "statusId": 2,
+      "precise": false,
+      "vehicle": "Starship V3",
+      "location": "Launch Complex 39A Starship Pad, Kennedy Space Center, FL, USA"
+    },
+    {
       "id": "3624047e-9891-420b-820f-7db4a7570383",
       "name": "SDA Tranche 2 Transport Layer G",
       "net": "2027-02-28T00:00:00Z",
@@ -270,15 +270,6 @@
       "precise": false,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
-    },
-    {
-      "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
-      "name": "Starlink Group 30-1 (Starship Flight 17)",
-      "net": "2027-03-31T00:00:00Z",
-      "statusId": 2,
-      "precise": false,
-      "vehicle": "Starship V3",
-      "location": "Launch Complex 39A Starship Pad, Kennedy Space Center, FL, USA"
     },
     {
       "id": "d89815f1-7cc8-4dad-b3c4-5db80a9f4c01",
@@ -621,6 +612,15 @@
       "precise": false,
       "vehicle": "Falcon 9 Block 5",
       "location": "Unknown Pad, Cape Canaveral SFS, FL, USA"
+    },
+    {
+      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
+      "name": "NROL-195",
+      "net": "2027-12-31T00:00:00Z",
+      "statusId": 2,
+      "precise": false,
+      "vehicle": "Falcon 9 Block 5",
+      "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
     },
     {
       "id": "dfd444f9-ddda-4b35-8f51-cda7cd801809",
@@ -1404,15 +1404,6 @@
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
-    },
-    {
-      "id": "4651fd8a-43de-4166-bf8f-c168b3bd1d2c",
-      "name": "NROL-97",
-      "net": "2026-10-02T03:54:00Z",
-      "statusId": 3,
-      "precise": true,
-      "vehicle": "Falcon Heavy",
-      "location": "Launch Complex 39A, Kennedy Space Center, FL, USA"
     }
   ]
 }
