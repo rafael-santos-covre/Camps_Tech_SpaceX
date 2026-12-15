@@ -1,15 +1,6 @@
 {
-  "fetchedAt": "2026-12-14T08:42:14.248Z",
+  "fetchedAt": "2026-12-15T06:20:10.204Z",
   "launches": [
-    {
-      "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
-      "name": "USSF-321",
-      "net": "2026-12-14T02:10:58Z",
-      "statusId": 3,
-      "precise": true,
-      "vehicle": "Falcon 9 Block 5",
-      "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
-    },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
       "name": "USSF-491",
@@ -38,6 +29,15 @@
       "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
     },
     {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "name": "Starlink Group 31-3 (Starship Flight 16)",
+      "net": "2026-12-20T21:00:00Z",
+      "statusId": 8,
+      "precise": true,
+      "vehicle": "Starship V3",
+      "location": "Orbital Launch Pad 2, SpaceX Starbase, TX, USA"
+    },
+    {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
       "name": "Starlink Group 15-19",
       "net": "2026-12-22T20:16:00Z",
@@ -54,15 +54,6 @@
       "precise": false,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 40, Cape Canaveral SFS, FL, USA"
-    },
-    {
-      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "name": "Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-31T00:00:00Z",
-      "statusId": 2,
-      "precise": false,
-      "vehicle": "Starship V3",
-      "location": "Orbital Launch Pad 2, SpaceX Starbase, TX, USA"
     },
     {
       "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
@@ -1224,6 +1215,15 @@
       "precise": false,
       "vehicle": "Falcon Heavy",
       "location": "Launch Complex 39A, Kennedy Space Center, FL, USA"
+    },
+    {
+      "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+      "name": "USSF-321",
+      "net": "2026-12-14T02:10:58Z",
+      "statusId": 3,
+      "precise": true,
+      "vehicle": "Falcon 9 Block 5",
+      "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
     },
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
