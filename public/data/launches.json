@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-16T14:03:53.680Z",
+  "fetchedAt": "2026-12-16T22:16:55.489Z",
   "launches": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
       "name": "USSF-491",
-      "net": "2026-12-17T02:21:00Z",
+      "net": "2026-12-17T04:16:56Z",
       "statusId": 1,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
@@ -472,6 +472,15 @@
     {
       "id": "37908d2e-fb37-4cb1-80ca-35f1ca949b76",
       "name": "Exolaunch Exo-1",
+      "net": "2027-12-31T00:00:00Z",
+      "statusId": 2,
+      "precise": false,
+      "vehicle": "Falcon 9 Block 5",
+      "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
+    },
+    {
+      "id": "388a2d4d-7779-4967-a825-56e751cc5ced",
+      "name": "MUSE (Multi-slit Solar Explorer)",
       "net": "2027-12-31T00:00:00Z",
       "statusId": 2,
       "precise": false,
