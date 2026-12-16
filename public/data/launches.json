@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T06:20:10.204Z",
+  "fetchedAt": "2026-12-16T02:33:07.799Z",
   "launches": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -32,7 +32,7 @@
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
       "name": "Starlink Group 31-3 (Starship Flight 16)",
       "net": "2026-12-20T21:00:00Z",
-      "statusId": 8,
+      "statusId": 1,
       "precise": true,
       "vehicle": "Starship V3",
       "location": "Orbital Launch Pad 2, SpaceX Starbase, TX, USA"
