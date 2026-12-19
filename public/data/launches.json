@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T20:59:11.249Z",
+  "fetchedAt": "2026-12-19T00:18:46.211Z",
   "launches": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -39,9 +39,9 @@
     },
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-      "name": "USSF-xxx (\"R-9\")",
+      "name": "USSF-494",
       "net": "2026-12-28T01:48:00Z",
-      "statusId": 8,
+      "statusId": 1,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
