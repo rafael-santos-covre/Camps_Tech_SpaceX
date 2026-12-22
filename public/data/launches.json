@@ -1,15 +1,6 @@
 {
-  "fetchedAt": "2026-12-22T15:39:43.521Z",
+  "fetchedAt": "2026-12-22T21:17:00.715Z",
   "launches": [
-    {
-      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "name": "Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-21T21:13:57Z",
-      "statusId": 9,
-      "precise": true,
-      "vehicle": "Starship V3",
-      "location": "Orbital Launch Pad 2, SpaceX Starbase, TX, USA"
-    },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Starlink Group 15-21",
@@ -1215,6 +1206,15 @@
       "precise": false,
       "vehicle": "Falcon Heavy",
       "location": "Launch Complex 39A, Kennedy Space Center, FL, USA"
+    },
+    {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "name": "Starlink Group 31-3 (Starship Flight 16)",
+      "net": "2026-12-21T21:13:57Z",
+      "statusId": 3,
+      "precise": true,
+      "vehicle": "Starship V3",
+      "location": "Orbital Launch Pad 2, SpaceX Starbase, TX, USA"
     },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
