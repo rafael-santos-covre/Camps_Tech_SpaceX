@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-23T21:27:45.954Z",
+  "fetchedAt": "2026-12-24T01:46:17.863Z",
   "launches": [
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Starlink Group 15-21",
-      "net": "2026-12-23T22:49:25Z",
+      "net": "2026-12-24T19:47:00Z",
       "statusId": 1,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
