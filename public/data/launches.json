@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T15:53:34.474Z",
+  "fetchedAt": "2026-12-24T21:09:09.917Z",
   "launches": [
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -13,7 +13,7 @@
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
       "name": "USSF-494",
-      "net": "2026-12-28T01:48:00Z",
+      "net": "2026-12-30T01:20:00Z",
       "statusId": 1,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
@@ -22,17 +22,8 @@
     {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
       "name": "Starlink Group 15-19",
-      "net": "2026-12-30T18:21:00Z",
+      "net": "2027-01-02T17:38:00Z",
       "statusId": 1,
-      "precise": true,
-      "vehicle": "Falcon 9 Block 5",
-      "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
-    },
-    {
-      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
-      "name": "NROL-195",
-      "net": "2027-01-03T08:50:00Z",
-      "statusId": 8,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
@@ -63,6 +54,15 @@
       "precise": false,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 40, Cape Canaveral SFS, FL, USA"
+    },
+    {
+      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
+      "name": "NROL-195",
+      "net": "2027-01-31T00:00:00Z",
+      "statusId": 2,
+      "precise": false,
+      "vehicle": "Falcon 9 Block 5",
+      "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
     },
     {
       "id": "542a51bb-2351-48b9-98c5-9db130fb4c29",
