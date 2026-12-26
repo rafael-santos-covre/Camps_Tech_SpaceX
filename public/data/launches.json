@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-26T08:21:53.536Z",
+  "fetchedAt": "2026-12-26T15:08:22.976Z",
   "launches": [
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Starlink Group 15-21",
-      "net": "2026-12-26T20:00:00Z",
+      "net": "2026-12-26T20:07:45Z",
       "statusId": 1,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
@@ -83,15 +83,6 @@
       "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
     },
     {
-      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-      "name": "Griffin Mission One",
-      "net": "2027-01-31T00:00:00Z",
-      "statusId": 2,
-      "precise": false,
-      "vehicle": "Falcon Heavy",
-      "location": "Launch Complex 39A, Kennedy Space Center, FL, USA"
-    },
-    {
       "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
       "name": "Starlink Group 30-1 (Starship Flight 17)",
       "net": "2027-01-31T00:00:00Z",
@@ -126,6 +117,15 @@
       "precise": false,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
+    },
+    {
+      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+      "name": "Griffin Mission One",
+      "net": "2027-02-28T00:00:00Z",
+      "statusId": 2,
+      "precise": false,
+      "vehicle": "Falcon Heavy",
+      "location": "Launch Complex 39A, Kennedy Space Center, FL, USA"
     },
     {
       "id": "a5556e79-a01f-48c6-b822-69bbadb4460d",
