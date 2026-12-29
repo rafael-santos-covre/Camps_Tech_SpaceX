@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T20:39:59.752Z",
+  "fetchedAt": "2026-12-29T03:31:21.351Z",
   "launches": [
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
@@ -450,6 +450,15 @@
       "precise": false,
       "vehicle": "Falcon 9 Block 5",
       "location": "Unknown Pad, Cape Canaveral SFS, FL, USA"
+    },
+    {
+      "id": "19b106df-000a-486c-b82f-31574b47866d",
+      "name": "CAPSTONE 02",
+      "net": "2027-12-31T00:00:00Z",
+      "statusId": 2,
+      "precise": false,
+      "vehicle": "Falcon 9 Block 5",
+      "location": "Space Launch Complex 40, Cape Canaveral SFS, FL, USA"
     },
     {
       "id": "c42d6d44-8130-4f38-8ff5-f32e2f566711",
@@ -904,6 +913,15 @@
     {
       "id": "7fed6954-5934-43ec-b32e-199d1759f215",
       "name": "6x Astranis MicroGEO",
+      "net": "2028-12-31T00:00:00Z",
+      "statusId": 2,
+      "precise": false,
+      "vehicle": "Falcon 9 Block 5",
+      "location": "Space Launch Complex 40, Cape Canaveral SFS, FL, USA"
+    },
+    {
+      "id": "05ddb8d9-55bf-4026-86fb-8256df6ee118",
+      "name": "Altus-2 to 5",
       "net": "2028-12-31T00:00:00Z",
       "statusId": 2,
       "precise": false,
