@@ -1,15 +1,6 @@
 {
-  "fetchedAt": "2026-12-30T16:27:45.586Z",
+  "fetchedAt": "2026-12-30T22:22:41.425Z",
   "launches": [
-    {
-      "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-      "name": "USSF-494",
-      "net": "2027-01-04T00:11:00Z",
-      "statusId": 1,
-      "precise": true,
-      "vehicle": "Falcon 9 Block 5",
-      "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
-    },
     {
       "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
       "name": "Amazon Leo (LF-05)",
@@ -18,6 +9,15 @@
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 40, Cape Canaveral SFS, FL, USA"
+    },
+    {
+      "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+      "name": "USSF-494",
+      "net": "2027-01-08T23:02:00Z",
+      "statusId": 1,
+      "precise": true,
+      "vehicle": "Falcon 9 Block 5",
+      "location": "Space Launch Complex 4E, Vandenberg SFB, CA, USA"
     },
     {
       "id": "5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb",
