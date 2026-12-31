@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-31T10:29:17.785Z",
+  "fetchedAt": "2026-12-31T18:04:33.219Z",
   "launches": [
     {
       "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
       "name": "Amazon Leo (LF-05)",
-      "net": "2027-01-07T23:49:00Z",
-      "statusId": 8,
+      "net": "2027-01-07T23:59:00Z",
+      "statusId": 1,
       "precise": true,
       "vehicle": "Falcon 9 Block 5",
       "location": "Space Launch Complex 40, Cape Canaveral SFS, FL, USA"
