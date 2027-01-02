@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T02:29:49.894Z",
+  "fetchedAt": "2027-01-02T09:32:18.271Z",
   "launches": [
     {
       "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
@@ -921,7 +921,7 @@
     },
     {
       "id": "562cb854-99a4-4b29-81c8-2fa14dacae55",
-      "name": "SEOPS Darkstar-1",
+      "name": "SEOPS Waymaker-3",
       "net": "2028-12-31T00:00:00Z",
       "statusId": 2,
       "precise": false,
